@@ -1,6 +1,6 @@
 # PixelPop
 
-> PixelPop is a design and digital marketing studio in India, led by Aryan, a senior UI/UX designer with 4+ years of experience. Brand identity, websites, UI/UX and social media for startups and local businesses. Remote-first, working with brands across India. Tagline: "Design that pops."
+> PixelPop is a design and digital marketing studio in India, led by Aryan, a senior UI/UX designer with 5 years of experience. Brand identity, websites, UI/UX and social media for startups and local businesses. Remote-first, working with brands across India. Tagline: "Design that pops."
 
 Website: https://pixelpop-designs.vercel.app/
 Instagram: https://www.instagram.com/pixelpop.labs/
@@ -28,7 +28,7 @@ Typical clients: cafés and restaurants, hotels and homestays, salons, boutiques
 - [FAQ](https://pixelpop-designs.vercel.app/#faq): common questions about cost, timelines and ownership
 
 ## Contact
-- Email: hello@pixelpop.studio
+- Email: sales@pixelpopdesigns.in
 - WhatsApp: https://wa.me/917018553248
 - Contact form: https://pixelpop-designs.vercel.app/#contact
 - Replies within one working day, Mon–Sat, 10am–7pm IST
