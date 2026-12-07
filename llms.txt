@@ -2,7 +2,7 @@
 
 > PixelPop is a design and digital marketing studio in India, led by Aryan, a senior UI/UX designer with 5 years of experience. Brand identity, websites, UI/UX and social media for startups and local businesses. Remote-first, working with brands across India. Tagline: "Design that pops."
 
-Website: https://pixelpop-designs.vercel.app/
+Website: https://www.pixelpopdesigns.in/
 Instagram: https://www.instagram.com/pixelpop.labs/
 Note: this PixelPop is not affiliated with other studios that use the PixelPop name.
 
@@ -20,15 +20,15 @@ Digital marketing: Social Media Management, Reels & Short Video, Local Presence,
 Typical clients: cafés and restaurants, hotels and homestays, salons, boutiques, coaching institutes, local product brands and startups.
 
 ## Pages
-- [Brand identity design](https://pixelpop-designs.vercel.app/brand-identity): what's included, process, prices and FAQ
-- [Website design](https://pixelpop-designs.vercel.app/web-design): what's included, process, prices and FAQ
-- [Social media design and management](https://pixelpop-designs.vercel.app/social-media-design): monthly plans and FAQ
-- [Pricing](https://pixelpop-designs.vercel.app/pricing): every plan and what is billed separately
-- [About](https://pixelpop-designs.vercel.app/about): who runs PixelPop and how the studio works
-- [FAQ](https://pixelpop-designs.vercel.app/#faq): common questions about cost, timelines and ownership
+- [Brand identity design](https://www.pixelpopdesigns.in/brand-identity): what's included, process, prices and FAQ
+- [Website design](https://www.pixelpopdesigns.in/web-design): what's included, process, prices and FAQ
+- [Social media design and management](https://www.pixelpopdesigns.in/social-media-design): monthly plans and FAQ
+- [Pricing](https://www.pixelpopdesigns.in/pricing): every plan and what is billed separately
+- [About](https://www.pixelpopdesigns.in/about): who runs PixelPop and how the studio works
+- [FAQ](https://www.pixelpopdesigns.in/#faq): common questions about cost, timelines and ownership
 
 ## Contact
 - Email: sales@pixelpopdesigns.in
 - WhatsApp: https://wa.me/917018553248
-- Contact form: https://pixelpop-designs.vercel.app/#contact
+- Contact form: https://www.pixelpopdesigns.in/#contact
 - Replies within one working day, Mon–Sat, 10am–7pm IST

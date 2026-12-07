@@ -1,4 +1,4 @@
-# PixelPop — https://pixelpop-designs.vercel.app/
+# PixelPop — https://www.pixelpopdesigns.in/
 # Every page is open to search engines and AI assistants.
 User-agent: *
 Allow: /
@@ -17,4 +17,4 @@ User-agent: Applebot
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://pixelpop-designs.vercel.app/sitemap.xml
+Sitemap: https://www.pixelpopdesigns.in/sitemap.xml
